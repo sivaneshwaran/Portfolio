@@ -27,8 +27,32 @@ const chola = document.querySelector(".chola");
 const behance = document.querySelector(".be");
 const figma = document.querySelector(".figma");
 const whatsapp = document.querySelector(".whatsapp");
+// Variables for Srollspy effect
+const menubtns = document.querySelectorAll(".menu-btn");
+const sections = document.querySelectorAll(".section");
 
-const menuTween = gsap.to(toggleIcon, {rotation:180, duration:1, repeat: 0});
+// Scrollspy effect
+window.addEventListener( "scroll", () => {
+    var current = " ";
+
+    sections.forEach((section) => {
+        const sectionTop = section.offsetTop
+        // console.log(`${section.id} = ${sectionTop}`)
+        // console.log(`scrollY = ${window.scrollY}`)
+        if(window.scrollY >= sectionTop - 60){
+            current = section.getAttribute("id");
+        }
+    });
+
+    menubtns.forEach((menubtn) => {
+        if(menubtn.getAttribute("href") !== `#${current}`){
+            menubtn.classList.remove("active-btn")
+        }else if(menubtn.getAttribute("href") === `#${current}`){
+            menubtn.classList.add("active-btn")
+
+        }
+    })
+})
 
 // Nav bar hidding script
 var lastScrollTop = 0;
@@ -38,14 +62,10 @@ window.addEventListener("scroll",()=>{
     var scrollVal = window.pageYOffset || document.documentElement.scrollTop;
     if(scrollVal > lastScrollTop){
         if(!sidebar_active){
-            // header.classList.add("nav-hide");
-            // console.log("scroll down");
             header.style.transform = "translateY(-16vh)";
         }
     }else if(scrollVal < lastScrollTop){
-            // header.style.marginTop = "0";
             header.style.transform = "translateY(0)";
-        // console.log("scroll up");
     }
     
     lastScrollTop = scrollVal <= 0? 0:scrollVal;
@@ -65,6 +85,7 @@ gsap.to(main_box, {
     opacity: 0
 });
 
+// Morphing animation for download button for resume
 function morph(){
     gsap.to("#download-path", {duration:1, morphSVG:"#tick-path", ease:"power.out"});
     download.setAttribute("disabled", "");
@@ -129,6 +150,8 @@ gsap.from(videoBox_2, {
     xPercent: -120
 });
 
+// Menu tween for Menu icon rotation
+const menuTween = gsap.to(toggleIcon, {rotation:180, duration:1, repeat: 0});
 
 // Menu bar toggle button 
 function toggle_click(){
@@ -182,30 +205,26 @@ zoom(chola);
 // Icon change for behance
 behance.addEventListener("mouseenter", ()=>{
     behance.setAttribute("src", "images/SVG/Behance Blue.svg");
-    console.log("mouseenter");
+    
 });
 behance.addEventListener("mouseleave", ()=>{
     behance.setAttribute("src", "images/SVG/Behance white.svg");
-    console.log("mouseleave");
-
 });
 
 // Icon change for Figma
 figma.addEventListener("mouseenter", ()=>{
     figma.setAttribute("src", "images/SVG/Figma color.svg");
-    console.log("mouseenter");
+    
 });
 figma.addEventListener("mouseleave", ()=>{
     figma.setAttribute("src", "images/SVG/Figma white.svg");
-    console.log("mouseleave");
 });
 
 // Icon change for whatsapp
 whatsapp.addEventListener("mouseenter", ()=>{
     whatsapp.setAttribute("src", "images/SVG/Whatsapp green.svg");
-    console.log("mouseenter");
+    
 });
 whatsapp.addEventListener("mouseleave", ()=>{
     whatsapp.setAttribute("src", "images/SVG/Whatsapp white.svg");
-    console.log("mouseleave");
 });

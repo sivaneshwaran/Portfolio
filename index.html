@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
 
+    <link rel="icon" type="image/x-icon" href="images/SVG/fevicon.svg">
+
 <!-- Google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,12 +15,11 @@
 
 <!-- Bootstrap link -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
 <!-- Fontawsome link -->
     <script src="https://kit.fontawesome.com/2a292e456c.js" crossorigin="anonymous"></script>
 
-<!-- Anmate.js link -->
+<!-- Animate CSS link -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 
 <!-- STYLE SHEET LINKS -->
@@ -35,12 +36,12 @@
 </head>
 <body>
 
-<!-- Header (Navbar in Heder) -->
+<!-- Header (Navbar in Header) -->
     <header class="intro container-fluid px-0">
     <!-- Navbar content only -->
         <nav class="Navbar container-fluid d-flex justify-content-center align-items-center p-0">
-            <div class="row w-100 animate__animated animate__zoomIn animate__slow ">
-            <!-- Column for "My Portfolio" -->
+            <div class="row w-100 animate__animated animate__zoomIn a animate__slow">
+            <!-- Column for "My Portfolio" name in Left Top corner -->
                 <div class="portfolio col-xl-3 col-lg-3 col-md-10 col-sm-5 col-10">
                     <h1><a href="#" class="nav-link fw-bold">My Portfolio</a></h1>
                 </div>
@@ -49,17 +50,17 @@
                 <div class="menuBar col-xl-9 col-lg-9 col-md-2 col-sm-7 col-2 d-flex justify-content-center align-items-center p-1" id="menuBar">
                     <ul class="menuBar-list  p-1">
                     <!-- Menu Button one "Home" -->
-                        <li><a href="#" class="nav-link menu-btn  active-btn" >Home</a></li>
+                        <li><a href="#home" class="nav-link menu-btn  active-btn" >Home</a></li>
                     <!-- Menu Button one "About me" -->
-                        <li><a href="#" class="nav-link menu-btn ">About me</a></li>
+                        <li><a href="#about-me" class="nav-link menu-btn ">About me</a></li>
                     <!-- Menu Button one "Skills" -->
-                        <li><a href="#" class="nav-link menu-btn ">Skills</a></li>
+                        <li><a href="#skills" class="nav-link menu-btn ">Skills</a></li>
                     <!-- Menu Button one "Projects"-->
-                        <li><a href="#" class="nav-link menu-btn ">Projects</a></li>
+                        <li><a href="#projects" class="nav-link menu-btn ">Projects</a></li>
                     <!-- Menu Button one "Education"-->
-                        <li><a href="#" class="nav-link menu-btn ">Education</a></li>
+                        <li><a href="#education" class="nav-link menu-btn ">Education</a></li>
                     <!-- Menu Button one "Experience"-->
-                        <li><a href="#" class="nav-link menu-btn ">Experience</a></li>
+                        <li><a href="#experience" class="nav-link menu-btn ">Experience</a></li>
                     </ul>     
 
                 <!-- Toggle button for Mobile screen menubar -->
@@ -81,22 +82,22 @@
     <div class="sidebar">        
         <ul class="sidebar-menu  p-1">
             <!-- Menu Button one "Home" -->
-                <li><a href="#" class="nav-link menu-btn active-btn" id="sidebar-btn">Home</a></li>
+                <li><a href="#home" class="nav-link menu-btn active-btn" id="sidebar-btn">Home</a></li>
             <!-- Menu Button one "About me" -->
-                <li><a href="#" class="nav-link menu-btn animate__animated" id="sidebar-btn">About me</a></li>
+                <li><a href="#about-me" class="nav-link menu-btn animate__animated" id="sidebar-btn">About me</a></li>
             <!-- Menu Button one "Skills" -->
-                <li><a href="#" class="nav-link menu-btn  animate__animated" id="sidebar-btn">Skills</a></li>
+                <li><a href="#skills" class="nav-link menu-btn  animate__animated" id="sidebar-btn">Skills</a></li>
             <!-- Menu Button one "Projects"-->
-                <li><a href="#" class="nav-link menu-btn animate__animated " id="sidebar-btn">Projects</a></li>
+                <li><a href="#projects" class="nav-link menu-btn animate__animated " id="sidebar-btn">Projects</a></li>
             <!-- Menu Button one "Education"-->
-                <li><a href="#" class="nav-link menu-btn animate__animated " id="sidebar-btn">Education</a></li>
+                <li><a href="#education" class="nav-link menu-btn animate__animated " id="sidebar-btn">Education</a></li>
             <!-- Menu Button one "Experience"-->
-                <li><a href="#" class="nav-link menu-btn animate__animated " id="sidebar-btn">Experience</a></li>
+                <li><a href="#experience" class="nav-link menu-btn animate__animated " id="sidebar-btn">Experience</a></li>
         </ul>     
     </div>
 
 <!-- SECTION 1 (Hero section) -->  
-    <section class="home d-flex justify-content-center align-items-center" id="home">
+    <section class="section home d-flex justify-content-center align-items-center" id="home">
         <div class="home-box">
             <div class="f-name animate__animated animate__fadeInUp ">
                 <span>Full</span>Stack
@@ -130,7 +131,7 @@
     </section>
 
 <!-- Section 2 for About me  -->
-    <section class="about-me d-flex justify-content-center align-items-center flex-column ">
+    <section class="section about-me d-flex justify-content-center align-items-center flex-column " id="about-me">
         <div class="about-box">
         <!-- Section Topic -->
             <h2 class="about text-success text-center w-100">About Me</h2>
@@ -178,7 +179,7 @@
     </section>
 
 <!-- Section 3 for skills  -->
-    <section class="container-fluid  d-flex justify-content-start align-items-start flex-column">
+    <section class="section container-fluid  d-flex justify-content-start align-items-start flex-column" id="skills">
         <div class="skills w-100 d-flex justify-content-center align-items-start p-0">
             <h2 class="skill-box w-50 w-lg-25 p-0 text-center fw-bolder h1 bg-success">My Skills</h2>
         </div>
@@ -217,7 +218,8 @@
                 <div class="container-fluid m-0 item7">GSAP</div> 
             </div>
         </div>
-
+        <div id="skills-end"></div>
+        
         <div class="badge backend">
             <h5 class="fw-bold">Backend technologies</h5>
             <div class="icons">
@@ -225,15 +227,14 @@
                 <div class="container-fluid m-0 item2">Spring MVC</div>
                 <div class="container-fluid m-0 item3">MySQL</div>
                 <div class="container-fluid m-0 item4">REST API</div>
-            </div>            
+            </div>  
         </div>
-
     </section>
 
 <!-- SECTION 4 (Major Projects) -->
-<section class="container-fluid" >
+<section class="section container-fluid" id="projects">
 <!-- Project I -->
-    <div class="pro-1">
+    <div class="pro-1" id="project-1">
         <div class="pro-1-box">
             <div class="textBox-1">
                 <h2><span>E-commerce</span><br> Website</h2>
@@ -250,9 +251,10 @@
             </div>
         </div>
     </div>
+    
 
 <!-- Project II -->
-    <div class="pro-2">
+    <div class="pro-2" id="project-2">
         <div class="pro-2-box">
             <div class="videoBox-2">
                 <video src="Videos/dummy.mp4" muted loop autoplay></video>
@@ -273,7 +275,7 @@
 </section>
 
 <!-- Section for Education -->
-<section class="education container-fluid p-5 ">
+<section class="section education container-fluid p-5 " id="education">
     <h2 class="edu-box fw-bolder h1">Education</h2>
 <!-- Institution Education -->
     <div class="institution d-flex justify-content-evenly align-items-center flex-column">
@@ -290,7 +292,7 @@
 </section>
 
 <!-- Experience Section -->
-<section class="experience container-fluid">
+<section class="section experience container-fluid" id="experience">
     <h2 class="exp-box fw-bolder h1">Experience</h2>
 <!-- PVR experience -->
     <div class="pvr d-flex justify-content-evenly align-items-center flex-column">
@@ -324,9 +326,13 @@
 <!-- WAYPOINT LINK -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.js" integrity="sha512-ZKNVEa7gi0Dz4Rq9jXcySgcPiK+5f01CqW+ZoKLLKr9VMXuCsw3RjWiv8ZpIOa0hxO79np7Ec8DDWALM0bDOaQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
+<!-- Bootstrap Link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
 <!-- Javascript file link -->
     <!-- <script src="JS/gsap.min.js"></script> -->
     <script src="JS/script.js"></script>
     <!-- <script src="JS/one.js"></script> -->
+
 </body>
 </html>

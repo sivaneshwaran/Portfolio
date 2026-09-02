@@ -90,19 +90,14 @@ body{
 .active-btn{
     color:#13D848;
     border: 1px solid #13D848;
-
 }
 
 .menu-btn:hover{
     color: #13D848;
     font-weight: bold;
-
     transition: 800ms;
 }
 
-.menu-btn:active{
-    color: blue;
-}
 
 .toggle{
     padding: 3px 5px;
